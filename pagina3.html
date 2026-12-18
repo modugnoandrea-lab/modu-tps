@@ -1,0 +1,30 @@
+<html>
+<body>
+
+    <h1>Dati di fatturazione</h1>
+
+    Indirizzo: <input type="text" id="indirizzo"><br>
+    Citta: <input type="text" id="citta"><br>
+    Nazione: <input type="text" id="nazione"><br>
+    Codice fiscale: <input type="text" id="cf"><br>
+
+    <button onclick="salva()">Avanti</button>
+
+    <script>
+        function salva() {
+            let indirizzo = document.getElementById("indirizzo").value;
+            let citta = document.getElementById("citta").value;
+            let nazione = document.getElementById("nazione").value;
+            let cf = document.getElementById("cf").value;
+
+            localStorage.setItem("indirizzoF", indirizzo);
+            localStorage.setItem("cittaF", citta);
+            localStorage.setItem("nazioneF", nazione);
+            localStorage.setItem("cf", cf);
+
+            window.location.href = "pagina4.html";
+        }
+    </script>
+
+</body>
+</html>
