@@ -1,0 +1,27 @@
+<html>
+<body>
+
+    <h1>Dati di spedizione</h1>
+
+    Indirizzo: <input type="text" id="indirizzo"><br>
+    Citta: <input type="text" id="citta"><br>
+    Nazione: <input type="text" id="nazione"><br>
+
+    <button onclick="salva()">Avanti</button>
+
+    <script>
+        function salva() {
+            let indirizzo = document.getElementById("indirizzo").value;
+            let citta = document.getElementById("citta").value;
+            let nazione = document.getElementById("nazione").value;
+
+            localStorage.setItem("indirizzoS", indirizzo);
+            localStorage.setItem("cittaS", citta);
+            localStorage.setItem("nazioneS", nazione);
+
+            window.location.href = "pagina3.html";
+        }
+    </script>
+
+</body>
+</html>
