@@ -1,0 +1,30 @@
+<html>
+<body>
+
+    <h1>Dati personali</h1>
+
+    Nome: <input type="text" id="nome"><br>
+    Cognome: <input type="text" id="cognome"><br>
+    Eta: <input type="number" id="eta"><br>
+    Sesso: <input type="text" id="sesso"><br>
+
+    <button onclick="salva()">Avanti</button>
+
+    <script>
+        function salva() {
+            let nome = document.getElementById("nome").value;
+            let cognome = document.getElementById("cognome").value;
+            let eta = document.getElementById("eta").value;
+            let sesso = document.getElementById("sesso").value;
+
+            localStorage.setItem("nome", nome);
+            localStorage.setItem("cognome", cognome);
+            localStorage.setItem("eta", eta);
+            localStorage.setItem("sesso", sesso);
+
+            window.location.href = "pagina2.html";
+        }
+    </script>
+
+</body>
+</html>
