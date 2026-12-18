@@ -1,0 +1,29 @@
+<html>
+<body>
+
+    <h1>Riepilogo</h1>
+
+    <script>
+        document.write("<h2>Dati personali</h2>");
+
+        document.write("Nome: " + localStorage.getItem("nome") + "<br>");
+        document.write("Cognome: " + localStorage.getItem("cognome") + "<br>");
+        document.write("Eta: " + localStorage.getItem("eta") + "<br>");
+        document.write("Sesso: " + localStorage.getItem("sesso") + "<br>");
+
+        document.write("<h2>Dati di spedizione</h2>");
+
+        document.write("Indirizzo: " + localStorage.getItem("indirizzoS") + "<br>");
+        document.write("Citta: " + localStorage.getItem("cittaS") + "<br>");
+        document.write("Nazione: " + localStorage.getItem("nazioneS") + "<br>");
+
+        document.write("<h2>Dati di fatturazione</h2>");
+
+        document.write("Indirizzo: " + localStorage.getItem("indirizzoF") + "<br>");
+        document.write("Citta: " + localStorage.getItem("cittaF") + "<br>");
+        document.write("Nazione: " + localStorage.getItem("nazioneF") + "<br>");
+        document.write("Codice fiscale: " + localStorage.getItem("cf") + "<br>");
+    </script>
+
+</body>
+</html>
